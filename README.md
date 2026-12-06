@@ -54,7 +54,7 @@ _Redacted in every image: operative account, tenant domain, subscription and ass
 - **Technical:** Audit logs a violation; Deny blocks it. Compliance status tells you a policy *saw* something, the effect tells you whether it could *stop* it.
 - **Technical:** Every ARM resource has a creation record in the Deployments blade. Tags first, deployment record second, that's the investigation order.
 - **Identity angle:** the root cause wasn't the intern, it was standing Contributor with no expiry and no guardrail that enforced. That's an IAM design problem.
-- [Fill: what you'd do differently.]
+- **What I'd do differently:** for every policy I assign, I'd test what actually happens when someone tries to break it, by attempting a non-compliant deployment in a sandbox, instead of trusting the assignment name or the compliance dashboard.
 
 ---
 
