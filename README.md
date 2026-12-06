@@ -37,7 +37,7 @@ A junior intern was granted temporary Contributor access to stand up a "test env
 _Redacted in every image: operative account, tenant domain, subscription and assignment IDs, assigner account, correlation ID, and all lab flag values._
 
 ## What broke / what surprised me
-- [Fill after the lab: what you assumed first, where you got stuck, what clicked.]
+- **Deny was never turned on.** Either nobody switched the naming policy to Deny, or it was left at its default value of Audit. The Parameters tab showed the effect as a *default value*, which points to the second: nobody made a decision, so the guardrail never had teeth.
 - The policy "worked": it detected the violation. It just wasn't allowed to do anything about it. Detection without enforcement is a governance gap, not a policy bug.
 
 ## Findings and recommendations
